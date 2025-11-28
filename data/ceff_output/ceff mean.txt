@@ -1,0 +1,10 @@
+Mean c_eff at t=33 = 4.534754e+19
+Mean c_eff at t=34 = 4.524336e+19
+Mean c_eff at t=35 = 4.809173e+19
+Mean c_eff at t=36 = 2.792580e+19
+Mean c_eff at t=37 = 2.385683e+19
+Mean c_eff at t=38 = 2.361043e+19
+Mean c_eff at t=39 = 2.485613e+19
+Mean c_eff at t=40 = 2.215463e+19
+Mean c_eff at t=41 = 2.215181e+19
+Mean c_eff at t=42 = 2.215181e+19
